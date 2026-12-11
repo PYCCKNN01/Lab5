@@ -1,0 +1,12 @@
+{
+  "email": "corp1_web@concert.ru",
+  "phone": "+79991112733",
+  "ownerName": "ООО Вектор",
+  "type": "CORPORATE",
+  "tier": "VIP_LOGE",
+  "basePrice": 1000.0,
+  "licensesCount": 5,
+  "options": [
+    { "name": "Fast Track", "price": 500.0 }
+  ]
+}
